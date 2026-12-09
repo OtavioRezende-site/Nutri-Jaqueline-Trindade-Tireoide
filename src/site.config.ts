@@ -1,6 +1,6 @@
 import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
 import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-import portraitMarinaImg from './assets/images/portrait_marina_duarte_1796668998562.jpg';
+// Foto de Jaqueline Trindade em alta resolução pendente
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
@@ -314,17 +314,17 @@ export function buildWhatsAppUrl(rawNumber: string, message?: string): string {
 
 export const siteConfig: SiteConfig = {
   professional: {
-    name: 'Marina Duarte',
-    shortName: 'Marina Duarte',
-    title: 'Nutricionista Clínica e Esportiva',
+    name: 'Jaqueline Trindade',
+    shortName: 'Jaqueline Trindade',
+    title: 'Nutricionista de tireoide e Hashimoto',
     registration: '',
     cityTag: 'Atendimento Presencial e Online',
     bio: {
       eyebrow: 'Apresentação',
-      heading: 'Conheça Marina Duarte',
+      heading: 'Conheça Jaqueline Trindade',
       lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
       paragraphs: [
-        'O trabalho de Marina Duarte parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
+        'O trabalho de Jaqueline Trindade parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
         'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
       ],
       pillars: [
@@ -343,17 +343,17 @@ export const siteConfig: SiteConfig = {
       ],
     },
     portrait: {
-      src: portraitMarinaImg,
-      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Marina Duarte em ambiente claro de consultório.',
+      src: '',
+      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Jaqueline Trindade em ambiente claro de consultório.',
       objectPosition: '50% 18%',
-      caption: 'Imagem ilustrativa da personagem demonstrativa Marina Duarte.',
+      caption: 'Imagem ilustrativa da personagem demonstrativa Jaqueline Trindade.',
     },
   },
   brand: {
     logo: {
-      wordmark: 'Marina Duarte',
-      monogram: 'MD',
-      descriptor: 'Nutricionista Clínica e Esportiva',
+      wordmark: 'Jaqueline Trindade',
+      monogram: 'JT',
+      descriptor: 'Nutricionista de tireoide e Hashimoto',
     },
     colors: {
       warmWhite: '#F7F5EF',
@@ -368,7 +368,7 @@ export const siteConfig: SiteConfig = {
     },
   },
   hero: {
-    identification: 'Marina Duarte • Nutricionista Clínica e Esportiva',
+    identification: 'Jaqueline Trindade • Nutricionista de tireoide e Hashimoto',
     headline: 'Uma alimentação que faz sentido para a sua vida.',
     subheadline:
       'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
@@ -398,10 +398,10 @@ export const siteConfig: SiteConfig = {
     covers: {
       desktopSrc: heroCoverDesktopImg,
       desktopAlt:
-        'Imagem ilustrativa de Marina Duarte em mesa de atendimento nutricional iluminada por luz natural.',
+        'Imagem ilustrativa de Jaqueline Trindade em mesa de atendimento nutricional iluminada por luz natural.',
       mobileSrc: heroCoverMobileImg,
       mobileAlt:
-        'Retrato vertical ilustrativo de Marina Duarte em ambiente acolhedor de atendimento.',
+        'Retrato vertical ilustrativo de Jaqueline Trindade em ambiente acolhedor de atendimento.',
     },
     framing: {
       desktopObjectPosition: '50% 45%',
@@ -418,7 +418,7 @@ export const siteConfig: SiteConfig = {
         {
           id: 'nutricao-clinica',
           number: '01',
-          title: 'Nutrição clínica',
+          title: 'Tireoide e Hashimoto',
           shortDescription:
             'Cuidado alimentar direcionado ao equilíbrio do organismo, exames e saúde cotidiana.',
           details:
@@ -437,7 +437,7 @@ export const siteConfig: SiteConfig = {
         {
           id: 'nutricao-esportiva',
           number: '02',
-          title: 'Nutrição esportiva',
+          title: 'Acompanhamento Tireoide Saudável',
           shortDescription:
             'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
           details:
@@ -456,7 +456,7 @@ export const siteConfig: SiteConfig = {
         {
           id: 'organizacao-alimentar',
           number: '03',
-          title: 'Organização alimentar',
+          title: 'Consulta online',
           shortDescription:
             'Estrutura prática para compras, cardápio da semana e refeições fora de casa sem rigidez.',
           details:
@@ -544,8 +544,7 @@ export const siteConfig: SiteConfig = {
         'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
       items: [
         {
-          id: 'presencial',
-          enabled: true,
+          id: 'presencial',      enabled: false,
           label: 'Encontro em consultório',
           title: 'Atendimento presencial',
           description:
@@ -690,9 +689,9 @@ export const siteConfig: SiteConfig = {
         'Qual é o melhor período para retorno?',
       ],
       objectives: [
-        'Nutrição clínica',
-        'Nutrição esportiva',
-        'Organização alimentar',
+        'Tireoide e Hashimoto',
+        'Acompanhamento Tireoide Saudável',
+        'Consulta online',
         'Outro objetivo',
       ],
       modalityOptions: [
@@ -757,21 +756,21 @@ export const siteConfig: SiteConfig = {
   },
   contact: {
     whatsapp: {
-      number: '',
+      number: '5567998317230',
       display: 'WhatsApp configurável para atendimento',
       defaultMessage:
         'Olá, gostaria de consultar informações sobre agendamento nutricional.',
-      baseUrl: '',
+      baseUrl: 'https://wa.me/5567998317230',
     },
     instagram: {
       handle: 'Perfil configurável no Instagram',
       url: '',
     },
     email: {
-      address: 'contato@exemplo-demonstrativo.br',
-      mailto: 'mailto:contato@exemplo-demonstrativo.br',
+      address: '',
+      mailto: '',
     },
-    hours: 'Horários de atendimento configuráveis',
+    hours: 'Atendimento online com horário agendado',
   },
   location: {
     eyebrow: 'Localização',
@@ -818,7 +817,7 @@ export const siteConfig: SiteConfig = {
     ],
   },
   settings: {
-    demoMode: true,
+    demoMode: false,
     demoNotice: 'Projeto demonstrativo. Profissional e conteúdo ilustrativos.',
     demoActionNotices: {
       whatsapp:
@@ -841,11 +840,11 @@ export const siteConfig: SiteConfig = {
       steps: true,
       differentials: true,
       modalities: true,
-      plans: true,
+      plans: false,
       testimonials: false,
       preContact: true,
       faq: true,
-      location: true,
+      location: false,
       finalCta: true,
     },
   },
