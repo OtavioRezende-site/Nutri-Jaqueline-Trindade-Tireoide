@@ -1,0 +1,67 @@
+{
+  "lead": 41,
+  "teste": "rotacao",
+  "copy": 1,
+  "data": "2026-12-09",
+  "conta_prospeccao": "@otaviorznd7",
+  "nutricionista": {
+    "nome": "Jaqueline Trindade",
+    "instagram": "@nutri.datireoide",
+    "perfil": "https://www.instagram.com/nutri.datireoide/",
+    "crn": "71725",
+    "nicho": "Tireoide e Hashimoto",
+    "seguidores": 61378,
+    "posts": 571,
+    "seguindo": 322,
+    "bio": "Tireoide e Hashimoto | Nutricionista Jaque Trindade CRN 71725 | +700 mulheres mais dispostas | Chega de cansaço, inchaço e dores do hipotireoidismo | ONLINE + de 10 países",
+    "link_bio": "bit.ly/49DbAeJ",
+    "link_bio_destino": "https://wa.me/5567998317230",
+    "whatsapp": "5567998317230",
+    "whatsapp_exibicao": "+55 67 99831-7230",
+    "estado_estimado": "Mato Grosso do Sul (DDD 67, sem cidade confirmada)"
+  },
+  "qualificacao": {
+    "ativa": true,
+    "ultimo_post": "2026-12-05",
+    "posts_recentes": ["2026-12-05", "2026-11-29", "2026-11-16"],
+    "sem_site_proprio": true,
+    "sem_dm_anterior": true,
+    "sem_seguidores_em_comum": true,
+    "nota": 4,
+    "evidencia_venda": "Consulta online em mais de 10 países, mais de 700 mulheres acompanhadas, programa Acompanhamento Tireoide Saudável, mentoria Atena, destaque Depoimentos no perfil, venda pelo WhatsApp"
+  },
+  "candidatas_descartadas": [
+    {"instagram": "@nutriika", "motivo": "Tem domínio próprio karinesarti.com.br/linkbio"},
+    {"instagram": "@anutridatireoide", "motivo": "Último post em 02/07/2025, inativa"},
+    {"instagram": "@giselecarvalhonutri", "motivo": "Link leva a site próprio no Canva (papodenutri.my.canva.site/gisele-carvalho)"},
+    {"instagram": "@nutri.thaisaoliver", "motivo": "Não encontrada na busca do Instagram"},
+    {"instagram": "@thaisserafimnutri", "motivo": "Não encontrada na busca do Instagram"}
+  ],
+  "site": {
+    "repositorio": "https://github.com/OtavioRezende-site/Nutri-Jaqueline-Trindade-Tireoide",
+    "url": "https://otaviorezende-site.github.io/Nutri-Jaqueline-Trindade-Tireoide/",
+    "modelo": "Modelo-LP-Nutricionista",
+    "github_pages_fonte": "GitHub Actions",
+    "deploy": "8 execuções, todas concluídas com sucesso (última 1da9e7e, 1m 12s)",
+    "titulo": "Jaqueline Trindade, nutricionista de tireoide e Hashimoto",
+    "modalidade": "somente online (presencial desativado)",
+    "planos": "seção desativada (sem preço confirmado)",
+    "depoimentos": "seção desativada (sem depoimentos verificados)",
+    "localizacao": "seção desativada (sem endereço/cidade confirmados)",
+    "email": "sem e-mail configurado, rótulo escondido",
+    "videos_hero": "desativados (videos.enabled false), hero usa a capa",
+    "capa_hero": "imagem editorial genérica do modelo (desktop 16:9 e mobile 9:16), textos alternativos sem o nome dela"
+  },
+  "foto": {
+    "status": "pendente",
+    "detalhe": "Foto em alta resolução a partir da foto real dela não foi enviada ao GitHub. Foto de perfil 150x150 baixada (5 KB) não é arquivo concedido para esta tarefa e o envio pelo navegador foi recusado. URLs do CDN do Instagram deram erro de assinatura. Retrato ficou como placeholder limpo (ícone de folha + nome) e index.html sem og:image. Aguardar envio do arquivo concedido para adicionar a foto no retrato e na prévia do link."
+  },
+  "pendencias": [
+    "Foto em alta resolução pendente (arquivo concedido a enviar depois)",
+    "Opções de modalidade do formulário de pré-contato ainda incluem Atendimento presencial (a seção visível de Modalidades mostra só Online)",
+    "Textos da bio e pilares são genéricos do modelo, sem fatos inventados",
+    "demoActionNotices ainda contêm textos de demonstração, mas demoMode é false e não aparecem",
+    "Revisão mobile não feita em viewport real (DevTools não abriu neste navegador); meta viewport confirmada e modelo responsivo"
+  ],
+  "dm": "não enviada"
+}
