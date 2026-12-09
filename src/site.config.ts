@@ -397,10 +397,10 @@ export const siteConfig: SiteConfig = {
     covers: {
       desktopSrc: heroCoverDesktopImg,
       desktopAlt:
-        'Imagem ilustrativa de Jaqueline Trindade em mesa de atendimento nutricional iluminada por luz natural.',
+        'Mesa de atendimento nutricional iluminada por luz natural.',
       mobileSrc: heroCoverMobileImg,
       mobileAlt:
-        'Retrato vertical ilustrativo de Jaqueline Trindade em ambiente acolhedor de atendimento.',
+        'Retrato vertical ilustrativo em ambiente acolhedor de atendimento.',
     },
     framing: {
       desktopObjectPosition: '50% 45%',
@@ -483,7 +483,7 @@ export const siteConfig: SiteConfig = {
           step: '01',
           title: 'Primeiro contato',
           description:
-            'Alinhamento inicial pelo pré-contato para entender seu objetivo, preferência de formato e disponibilidade de horário.',
+            'Alinhamento inicial pelo pré contato para entender seu objetivo, preferência de formato e disponibilidade de horário.',
         },
         {
           step: '02',
@@ -712,7 +712,7 @@ export const siteConfig: SiteConfig = {
         nameLabel: 'Seu nome (opcional)',
         namePlaceholder: 'Como gostaria de ser chamado(a)',
         notesLabel: 'Algo breve que queira acrescentar (opcional)',
-        notesPlaceholder: 'Ex.: preferência por determinado dia da semana.',
+        notesPlaceholder: 'Exemplo preferência por determinado dia da semana.',
         planPrefix: 'Modalidade consultada',
       },
     },
@@ -740,7 +740,7 @@ export const siteConfig: SiteConfig = {
         {
           question: 'Como solicito o agendamento de um horário?',
           answer:
-            'Você pode usar o fluxo de pré-contato nesta página para organizar seu objetivo, preferência de modalidade e melhor período, facilitando a confirmação dos horários disponíveis.',
+            'Você pode usar o fluxo de pré contato nesta página para organizar seu objetivo, preferência de modalidade e melhor período, facilitando a confirmação dos horários disponíveis.',
         },
       ],
     },
@@ -768,7 +768,7 @@ export const siteConfig: SiteConfig = {
       address: '',
       mailto: '',
     },
-    hours: 'Atendimento online com horário agendado',
+    hours: 'Online com horário agendado',
   },
   location: {
     eyebrow: 'Localização',
