@@ -380,7 +380,7 @@ export const siteConfig: SiteConfig = {
       label: 'Conheça o acompanhamento',
       href: '#etapas',
     },
-    videos: {      enabled: false,
+    videos: {      enabled: true,
       concept:
         'Vídeo realista de atendimento nutricional, escuta e planejamento alimentar em consultório.',
       desktop: {
