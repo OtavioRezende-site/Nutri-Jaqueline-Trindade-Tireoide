@@ -439,13 +439,13 @@ export const siteConfig: SiteConfig = {
           number: '02',
           title: 'Acompanhamento Tireoide Saudável',
           shortDescription:
-            'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
+            'Acompanhamento para você entender a sua tireoide e recuperar a disposição no dia a dia.',
           details:
-            'Organização da alimentação antes, durante e após as sessões de exercício para apoiar disposição, constância e recuperação física de praticantes recreativos ou regulares.',
+            'No Acompanhamento Tireoide Saudável você aprende a cuidar da tireoide com alimentação possível e acompanhamento próximo.',
           focusPoints: [
-            'Distribuição energética de acordo com os horários de treino',
-            'Atenção à hidratação e recuperação entre sessões',
-            'Planejamento realista para dias de treino e descanso',
+            'Atenção à disposição e à energia ao longo do dia',
+            'Atenção à hidratação e à rotina de sono',
+            'Planejamento realista para a sua rotina',
           ],
           image: {
             src: areaEsportivaImg,
@@ -458,9 +458,9 @@ export const siteConfig: SiteConfig = {
           number: '03',
           title: 'Consulta online',
           shortDescription:
-            'Estrutura prática para compras, cardápio da semana e refeições fora de casa sem rigidez.',
+            'Consulta por videochamada com avaliação completa e plano enviado em formato digital.',
           details:
-            'Construção de combinações simples, listas de equivalências e estratégias de preparo que tornam possível manter constância mesmo em semanas corridas ou viagens.',
+            'Na consulta online, Jaqueline atende você de onde estiver com avaliação completa e plano sob medida.',
           focusPoints: [
             'Listas de substituições claras para variar sem complicação',
             'Roteiro prático para compras e pré-preparo semanal',
@@ -541,7 +541,7 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Atendimento',
       title: 'Atendimento online, adaptado ao seu dia.',
       subtitle:
-        'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
+        'Atendimento online por videochamada para você de onde estiver.',
       items: [
         {
           id: 'presencial',      enabled: false,
@@ -701,7 +701,7 @@ export const siteConfig: SiteConfig = {
       ],
       periodOptions: ['Manhã', 'Tarde', 'Início da noite'],
       demoNotice:
-        'Modo demonstrativo ativo: a mensagem abaixo é uma prévia ilustrativa e nenhuma informação é enviada.',
+        '',
       labels: {
         back: 'Voltar',
         next: 'Avançar',
