@@ -325,7 +325,7 @@ export const siteConfig: SiteConfig = {
       lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
       paragraphs: [
         'O trabalho de Jaqueline Trindade parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
-        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
+        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida, unindo atenção clínica às demandas práticas do dia a dia.',
       ],
       pillars: [
         {
@@ -575,7 +575,7 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Planos de acompanhamento',
       title: 'Três formatos para o seu momento de cuidado.',
       subtitle:
-        'Compare o que está incluído em cada etapa — do planejamento inicial ao suporte continuado.',
+        'Compare o que está incluído em cada etapa, do planejamento inicial ao suporte continuado.',
       illustrativeNote:
         'Valores, nomenclaturas e benefícios exibidos em caráter ilustrativo para demonstração, totalmente configuráveis conforme cada atendimento.',
       featureCatalog: [
@@ -775,7 +775,7 @@ export const siteConfig: SiteConfig = {
     subtitle:
       'Estrutura preparada para exibir endereço completo, fotografia do local, mapa interativo e links de rota quando configurados.',
     addressConfirmed: false,
-    demoTitle: 'Localização demonstrativa — endereço configurável',
+    demoTitle: 'Localização demonstrativa, endereço configurável',
     demoSubtitle:
       'No ambiente demonstrativo, nenhum endereço real é atribuído. Ao personalizar este modelo, insira aqui o endereço confirmado do consultório para ativar o mapa e as rotas.',
     demoMapLabel:
