@@ -317,8 +317,8 @@ export const siteConfig: SiteConfig = {
     name: 'Jaqueline Trindade',
     shortName: 'Jaqueline Trindade',
     title: 'Nutricionista de tireoide e Hashimoto',
-    registration: '',
-    cityTag: 'Atendimento Presencial e Online',
+    registration: 'CRN 71725',
+    cityTag: 'Atendimento online em mais de 10 países',
     bio: {
       eyebrow: 'Apresentação',
       heading: 'Conheça Jaqueline Trindade',
@@ -344,9 +344,9 @@ export const siteConfig: SiteConfig = {
     },
     portrait: {
       src: '',
-      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Jaqueline Trindade em ambiente claro de consultório.',
+      alt: 'Jaqueline Trindade',
       objectPosition: '50% 18%',
-      caption: 'Imagem ilustrativa da personagem demonstrativa Jaqueline Trindade.',
+      caption: 'Jaqueline Trindade',
     },
   },
   brand: {
@@ -369,7 +369,7 @@ export const siteConfig: SiteConfig = {
   },
   hero: {
     identification: 'Jaqueline Trindade • Nutricionista de tireoide e Hashimoto',
-    headline: 'Uma alimentação que faz sentido para a sua vida.',
+    headline: 'Chega de cansaço inchaço e dores do hipotireoidismo',
     subheadline:
       'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
     primaryCta: {
@@ -539,7 +539,7 @@ export const siteConfig: SiteConfig = {
     },
     modalities: {
       eyebrow: 'Atendimento',
-      title: 'Presencial e online, adaptados ao seu dia.',
+      title: 'Atendimento online, adaptado ao seu dia.',
       subtitle:
         'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
       items: [
@@ -679,7 +679,7 @@ export const siteConfig: SiteConfig = {
       items: [],
     },
     preContact: {
-      eyebrow: 'Pré-contato',
+      eyebrow: 'Pré contato',
       title: 'Prepare seu pedido de agendamento em três passos.',
       subtitle:
         'Responda às três perguntas rápidas para organizar sua mensagem antes de conversar.',
@@ -747,7 +747,7 @@ export const siteConfig: SiteConfig = {
     },
     finalCta: {
       eyebrow: 'Próximo passo',
-      title: 'Quer conversar sobre o seu momento e conhecer o acompanhamento?',
+      title: 'Pronta para cuidar da sua tireoide?',
       subtitle:
         'Organize seu contato inicial de forma simples para alinhar modalidade e disponibilidade de agenda.',
       ctaLabel: 'Agendar minha consulta',
@@ -757,14 +757,13 @@ export const siteConfig: SiteConfig = {
   contact: {
     whatsapp: {
       number: '5567998317230',
-      display: 'WhatsApp configurável para atendimento',
+      display: '+55 67 99831-7230',
       defaultMessage:
         'Olá, gostaria de consultar informações sobre agendamento nutricional.',
       baseUrl: 'https://wa.me/5567998317230',
     },
     instagram: {
-      handle: 'Perfil configurável no Instagram',
-      url: '',
+      handle: '@nutri.datireoide',      url: 'https://www.instagram.com/nutri.datireoide/',
     },
     email: {
       address: '',
@@ -818,7 +817,7 @@ export const siteConfig: SiteConfig = {
   },
   settings: {
     demoMode: false,
-    demoNotice: 'Projeto demonstrativo. Profissional e conteúdo ilustrativos.',
+    demoNotice: '',
     demoActionNotices: {
       whatsapp:
         'Modo demonstrativo: nenhum número real foi vinculado. Quando configurado, este botão abrirá o WhatsApp com a mensagem contextual.',
