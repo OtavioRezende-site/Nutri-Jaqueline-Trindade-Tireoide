@@ -1,6 +1,6 @@
 import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
 import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-// Foto de Jaqueline Trindade em alta resolução pendente
+import retratoJaquelineImg from './assets/images/retrato-jaqueline-trindade-site.jpg';
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
@@ -343,7 +343,7 @@ export const siteConfig: SiteConfig = {
       ],
     },
     portrait: {
-      src: '',
+        src: retratoJaquelineImg,
       alt: 'Jaqueline Trindade',
       objectPosition: '50% 18%',
       caption: 'Jaqueline Trindade',
@@ -694,7 +694,6 @@ export const siteConfig: SiteConfig = {
         'Outro objetivo',
       ],
       modalityOptions: [
-        'Atendimento presencial',
         'Atendimento online',
         'Ainda estou avaliando',
       ],
